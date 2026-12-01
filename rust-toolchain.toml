@@ -4,6 +4,6 @@
 # manager on the rust image of the same version, which tests/test_pinned_versions.py holds equal;
 # Dependabot raises both in its monthly infrastructure pull request.
 [toolchain]
-channel = "1.99.1"
+channel = "1.100.1"
 profile = "minimal"
 components = ["clippy", "rustfmt"]

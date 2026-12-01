@@ -4,7 +4,7 @@
 # accepts. The base is a dated build of Ubuntu 24.04, which Dependabot raises. It is built for
 # linux/amd64 and for linux/arm64, Windows on ARM, and installs the same packages on both: Docker's
 # and NVIDIA's repositories publish each of them for both architectures, so apt takes the build's own.
-FROM ubuntu:noble-20261024.1
+FROM ubuntu:noble-20261110.1
 ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates curl gnupg sudo systemd systemd-sysv dbus iproute2 iptables \
